@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MobiKazi</string>
+    <string name="login_title">MobiKazi</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="form_title">Welcome to MKazi</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_address">Address</string>
+    <string name="hint_education">Education Level</string>
+    <string name="btn_submit">Submit</string>
+    <string name="submission_title">Welcome to Mkazi</string>
+    <string name="submission_intro">You submitted the following information</string>
+    <string name="label_name">Name:</string>
+    <string name="label_phone">Phone:</string>
+    <string name="label_address">Address:</string>
+    <string name="label_education">Education:</string>
+    <string name="btn_questionnaire">Take Questionnaire</string>
+    <string name="questionnaire_title">Questionnaire</string>
+    <string name="label_gender">Gender</string>
+    <string name="radio_male">Male</string>
+    <string name="radio_female">Female</string>
+    <string name="label_age">Age</string>
+    <string name="hint_age">Enter your age</string>
+    <string name="label_languages">Languages capable of speaking fluently</string>
+    <string name="cb_english">English</string>
+    <string name="cb_kiswahili">Kiswahili</string>
+    <string name="cb_other">Other</string>
+    <string name="hint_other_language">Please specify</string>
+    <string name="btn_submit_questionnaire">Submit</string>
+    <string name="error_invalid_credentials">Invalid credentials</string>
+    <string name="error_fill_all_fields">Please fill in all fields</string>
+    <string name="error_select_gender">Please select a gender</string>
+    <string name="error_enter_age">Please enter your age</string>
+    <string name="error_select_language">Please select at least one language</string>
+    <string name="error_specify_other">Please specify the other language</string>
+</resources>
